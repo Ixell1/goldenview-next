@@ -1856,6 +1856,15 @@
     .blog-breadcrumb a:hover { color:#fff; }
     .blog-breadcrumb span { opacity:0.5; margin:0 0.2rem; }
     .blog-post-meta { font-size:0.85rem; color:rgba(255,255,255,0.7); font-weight:500; }
+    /* photographer + license line for Wikimedia covers (CC BY / CC BY-SA require it) */
+    .blog-post-credit {
+      position:absolute; right:1rem; bottom:0.7rem; z-index:2; margin:0;
+      max-width:calc(100% - 2rem); text-align:right;
+      font-size:0.68rem; line-height:1.4; color:rgba(255,255,255,0.72);
+      text-shadow:0 1px 2px rgba(0,0,0,0.6);
+    }
+    .blog-post-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+    .blog-post-credit a:hover { color:#fff; }
 
     .blog-post-body {
       max-width:760px; margin:3.2rem auto 0;

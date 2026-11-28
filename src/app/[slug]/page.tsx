@@ -6,7 +6,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import CTASection from '@/components/CTASection';
 import RevealOnScroll from '@/components/RevealOnScroll';
-import { BLOG_POSTS, getPost, type Block } from '@/data/blog';
+import { BLOG_POSTS, getPost, type Block, type BlogPost } from '@/data/blog';
 
 const SITE = 'https://goldenview.rs';
 
@@ -90,14 +90,27 @@ export default async function BlogPostPage({ params }: Params) {
   const post = getPost(slug);
   if (!post) notFound();
 
-  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const picked = (post.related ?? [])
+    .map((s) => getPost(s))
+    .filter((p): p is BlogPost => !!p && p.slug !== post.slug);
+  const related = [...picked, ...BLOG_POSTS.filter((p) => p.slug !== post.slug && !picked.includes(p))].slice(0, 2);
 
+  const credit = post.coverCredit;
   const articleLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: post.title,
     description: post.description,
-    image: [`${SITE}${post.cover}`],
+    image: credit
+      ? [{
+          '@type': 'ImageObject',
+          url: `${SITE}${post.cover}`,
+          creditText: credit.author,
+          creator: { '@type': 'Person', name: credit.author },
+          license: credit.licenseUrl,
+          acquireLicensePage: credit.source,
+        }]
+      : [`${SITE}${post.cover}`],
     datePublished: post.date,
     dateModified: post.date,
     inLanguage: 'sr-RS',
@@ -130,7 +143,7 @@ export default async function BlogPostPage({ params }: Params) {
       <article className="blog-post">
         <header className="blog-post-hero">
           <div className="blog-post-hero-bg">
-            <Image src={post.cover} alt={post.coverAlt} fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+            <Image src={post.cover} alt={post.coverAlt} fill priority sizes="100vw" style={{ objectFit: 'cover', objectPosition: post.coverPosition }} />
           </div>
           <div className="blog-post-hero-content">
             <nav className="blog-breadcrumb" aria-label="Breadcrumb">
@@ -140,6 +153,14 @@ export default async function BlogPostPage({ params }: Params) {
             <h1>{post.title}</h1>
             <p className="blog-post-meta">{fmt(post.date)} · {post.readingMinutes} min čitanja</p>
           </div>
+          {credit && (
+            <p className="blog-post-credit">
+              Foto:{' '}
+              <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.author}</a>
+              , Wikimedia Commons,{' '}
+              <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer license">{credit.license}</a>
+            </p>
+          )}
         </header>
 
         <div className="container">
@@ -161,7 +182,7 @@ export default async function BlogPostPage({ params }: Params) {
                 {related.map((p) => (
                   <Link key={p.slug} href={`/${p.slug}`} className="blog-card">
                     <div className="blog-card-img">
-                      <Image src={p.cover} alt={p.coverAlt} fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: 'cover' }} />
+                      <Image src={p.cover} alt={p.coverAlt} fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: 'cover', objectPosition: p.coverPosition }} />
                     </div>
                     <div className="blog-card-body">
                       <span className="blog-card-meta">{fmt(p.date)} · {p.readingMinutes} min</span>

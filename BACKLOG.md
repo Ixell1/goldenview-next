@@ -12,6 +12,24 @@ Status: urađeno (komponenta `src/components/NewYearPromo.tsx`, CSS blok `ny-` u
 7. [x] Kapa Deda Mraza na gornjem levom uglu kartice
 8. [x] Broj za rezervacije restorana (063 / 661-263) + napomena: apartmani se doplaćuju i rezervišu posebno
 
+9. [x] Natpis gore promenjen u „Ograničeno na 50 mesta - rezervišite na vreme" (commit 3bcdc7f, live). Duplirana rečenica iz teksta ispod je uklonjena.
+
+## 2026-11-28 - 11 novih blogova (hrana + turistički vodiči)
+Status: urađeno, objavljeno 28.11.2026. Sudija: svih 11 PROLAZ. Slike: tekstovi o hrani dobijaju prave fotke restorana, vodiči dobijaju Wikimedia Commons fotke sa potpisom autora i licencom.
+
+1. [x] Gde jesti u Sokobanji: vodič od doručka do večere
+2. [x] Šta probati u Sokobanji: domaća kuhinja i specijaliteti
+3. [x] Doručak u Sokobanji: gde i šta doručkovati
+4. [x] Roštilj i stekovi u Sokobanji
+5. [x] Romantična večera u Sokobanji
+6. [x] Lepterija i Sokograd: vodič za šetnju i uspon
+7. [x] Vodopad Ripaljka: kako stići i kada je najlepši
+8. [x] Bovansko jezero: kupanje, ribolov i izlet
+9. [x] Rtanj: izlet iz Sokobanje
+10. [x] Kako doći do Sokobanje iz Beograda, Niša i Novog Sada
+11. [x] Sokobanja zimi (Ilijin dodatak, 28.11.): zimski doživljaji, ne smeštaj, da se ne preklapa sa postojećim tekstom „Nova godina i zimovanje"
+
 ## Otvoreno
 - [ ] **Posle 2.1.2027:** ukloniti sezonsku sekciju — obrisati liniju `<NewYearPromo />` u `src/app/page.tsx`, fajl `src/components/NewYearPromo.tsx` i CSS blok „NOVA GODINA 2027." u `globals.css`
 - [ ] Booking widget (Mobile-Calendar) prikazuje datume i dugmad **ćirilicom** („нов", „Одрасли", „Претрага") jer je MCBE srpski prevod ćiriličan, a sajt je latinica. Predlog: preslovljavanje ćirilica → latinica unutar widgeta
+- [ ] Vodiči (Ripaljka, Lepterija, Bovansko jezero): sudija savetuje više unikatnih informacija. Najjači potez: zameniti Wikimedia fotke sopstvenim fotkama i dodati iskustva gostiju

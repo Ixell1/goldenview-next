@@ -54,7 +54,7 @@ export default function BlogIndex() {
             {posts.map((p, i) => (
               <Link key={p.slug} href={`/${p.slug}`} className={`blog-card reveal ${i % 3 === 1 ? 'delay-1' : i % 3 === 2 ? 'delay-2' : ''}`}>
                 <div className="blog-card-img">
-                  <Image src={p.cover} alt={p.coverAlt} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
+                  <Image src={p.cover} alt={p.coverAlt} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: 'cover', objectPosition: p.coverPosition }} />
                 </div>
                 <div className="blog-card-body">
                   <span className="blog-card-meta">{fmt(p.date)} · {p.readingMinutes} min</span>
