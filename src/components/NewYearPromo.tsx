@@ -15,6 +15,9 @@ function seeded(seed: number) {
     return s / 4294967296;
   };
 }
+const PILL_SR = 'Ograničeno na 50 mesta - rezervišite na vreme';
+const PILL_EN = 'Limited to 50 seats - book early';
+
 const rand = seeded(20261231);
 const FLAKES = Array.from({ length: 38 }, () => ({
   left: (rand() * 100).toFixed(2),
@@ -108,7 +111,8 @@ export default function NewYearPromo() {
             <div className="ny-content">
               <span className="ny-pill">
                 <span className="ny-pill-dot" aria-hidden="true" />
-                <span data-sr="Ograničen broj mesta" data-en="Limited seating">Ograničen broj mesta</span>
+                {/*   keeps the dash on line 1 when the pill wraps on phones */}
+                <span className="ny-pill-text" data-sr={PILL_SR} data-en={PILL_EN}>{PILL_SR}</span>
               </span>
               <span className="eyebrow">
                 <span data-sr="31. decembar i 1. januar" data-en="December 31 & January 1">31. decembar i 1. januar</span>
@@ -121,10 +125,10 @@ export default function NewYearPromo() {
               </h2>
               <p className="ny-lead">
                 <span
-                  data-sr="Dočekajte 2027. uz muziku uživo, bogat praznični meni i neograničeno piće sa velikim izborom. Slavlje nastavljamo i 1. januara na reprizi. Broj mesta je ograničen, zato rezervišite na vreme."
-                  data-en="Ring in 2027 with live music, a rich festive menu and unlimited drinks with a wide selection. The celebration continues on January 1 with an encore night. Seating is limited, so book early."
+                  data-sr="Dočekajte 2027. uz muziku uživo, bogat praznični meni i neograničeno piće sa velikim izborom. Slavlje nastavljamo i 1. januara na reprizi."
+                  data-en="Ring in 2027 with live music, a rich festive menu and unlimited drinks with a wide selection. The celebration continues on January 1 with an encore night."
                 >
-                  Dočekajte 2027. uz muziku uživo, bogat praznični meni i neograničeno piće sa velikim izborom. Slavlje nastavljamo i 1. januara na reprizi. Broj mesta je ograničen, zato rezervišite na vreme.
+                  Dočekajte 2027. uz muziku uživo, bogat praznični meni i neograničeno piće sa velikim izborom. Slavlje nastavljamo i 1. januara na reprizi.
                 </span>
               </p>
               <ul className="ny-includes">
