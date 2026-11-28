@@ -2108,3 +2108,117 @@
       .amenities-grid { grid-template-columns:repeat(2, 1fr); }
       .amenities-section { margin:0 0.75rem; padding:3rem 1.25rem; }
     }
+
+    /* ===================== NOVA GODINA 2027. (sezonska sekcija, home) =====================
+       Sve klase imaju ny- prefiks. Posle praznika: obriši ovaj blok + <NewYearPromo />. */
+    .ny-section { padding:1.5rem 0 3.4rem; overflow-x:clip; }
+    .ny-wrap { position:relative; }
+    .ny-card {
+      position:relative;
+      display:grid;
+      grid-template-columns:minmax(0, 1.05fr) minmax(0, 1fr);
+      border-radius:var(--r-lg);
+      overflow:hidden;
+      background:
+        radial-gradient(120% 90% at 100% 0%, rgba(201,168,76,0.18), transparent 55%),
+        radial-gradient(90% 70% at 0% 100%, rgba(140,24,32,0.22), transparent 60%),
+        #14110D;
+      border:1px solid rgba(201,168,76,0.35);
+      box-shadow:0 24px 60px rgba(15,14,12,0.28);
+      color:#F4ECDB;
+    }
+    .ny-media { position:relative; min-height:480px; }
+    .ny-media::after {
+      content:''; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(90deg, transparent 72%, rgba(20,17,13,0.55));
+    }
+    .ny-content {
+      position:relative; z-index:2;
+      padding:2.6rem 2.8rem 2.4rem;
+      display:flex; flex-direction:column; justify-content:center;
+    }
+    .ny-pill {
+      display:inline-flex; align-items:center; gap:0.5rem; align-self:flex-start;
+      padding:0.38rem 0.85rem; border-radius:var(--r-pill);
+      border:1px solid rgba(232,200,122,0.5); background:rgba(201,168,76,0.12);
+      color:var(--gold-light); font-size:0.72rem; font-weight:700;
+      letter-spacing:0.08em; text-transform:uppercase; margin-bottom:1rem;
+    }
+    .ny-pill-dot { width:7px; height:7px; border-radius:50%; background:#E5484D; animation:ny-pulse 2s infinite; }
+    @keyframes ny-pulse {
+      0%   { box-shadow:0 0 0 0 rgba(229,72,77,0.55); }
+      70%  { box-shadow:0 0 0 8px rgba(229,72,77,0); }
+      100% { box-shadow:0 0 0 0 rgba(229,72,77,0); }
+    }
+    .ny-content .eyebrow { color:var(--gold-light); margin-bottom:0.5rem; }
+    .ny-title { color:#FBF6EA; font-size:clamp(1.9rem, 3.2vw, 2.7rem); margin-bottom:0.9rem; text-wrap:balance; }
+    .ny-title .cursive { display:block; color:var(--gold-light); font-size:0.82em; margin-top:0.15rem; letter-spacing:0; }
+    .ny-lead { color:rgba(244,236,219,0.84); line-height:1.7; font-size:0.98rem; margin-bottom:1.1rem; text-wrap:pretty; }
+    .ny-includes { list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem 1.3rem; margin:0 0 1.4rem; padding:0; }
+    .ny-includes li { position:relative; padding-left:1rem; font-size:0.9rem; font-weight:600; color:#F4ECDB; }
+    .ny-includes li::before {
+      content:''; position:absolute; left:0; top:50%; width:6px; height:6px; margin-top:-3px;
+      border-radius:50%; background:var(--gold);
+    }
+    .ny-prices { display:grid; grid-template-columns:1fr 1fr; gap:0.9rem; margin-bottom:1.5rem; }
+    .ny-price {
+      display:flex; flex-direction:column; gap:0.15rem;
+      padding:1rem 1.1rem; border-radius:var(--r-md);
+      border:1px solid rgba(201,168,76,0.3); background:rgba(255,255,255,0.04);
+    }
+    .ny-price--main { border-color:rgba(232,200,122,0.65); background:rgba(201,168,76,0.1); }
+    .ny-date { font-size:0.75rem; font-weight:700; letter-spacing:0.12em; color:var(--gold); }
+    .ny-price-label { font-size:0.95rem; font-weight:700; color:#FBF6EA; }
+    .ny-amount {
+      font-family:'Cormorant Garamond', serif; font-size:2.6rem; font-weight:600;
+      line-height:1; color:var(--gold-light); margin-top:0.35rem;
+    }
+    .ny-per { font-size:0.78rem; color:rgba(244,236,219,0.66); }
+    .ny-actions { display:flex; flex-direction:column; align-items:flex-start; gap:0.5rem; margin-bottom:1.1rem; }
+    .ny-actions-label { font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:rgba(244,236,219,0.62); }
+    .ny-cta { gap:0.55rem; }
+    .ny-note { font-size:0.85rem; color:rgba(244,236,219,0.72); line-height:1.6; text-wrap:pretty; }
+    .ny-note a { color:var(--gold-light); font-weight:600; text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
+    .ny-note a:hover { color:#fff; }
+
+    /* Sneg: čist CSS. container-type:size → pahulje padaju tačno do dna kartice (105cqh). */
+    .ny-snow { position:absolute; inset:0; z-index:1; overflow:hidden; pointer-events:none; container-type:size; }
+    .ny-flake {
+      position:absolute; top:-10px; border-radius:50%; background:#fff;
+      box-shadow:0 0 6px rgba(255,255,255,0.6);
+      animation-name:ny-fall; animation-timing-function:linear; animation-iteration-count:infinite;
+      will-change:transform;
+    }
+    @keyframes ny-fall {
+      from { transform:translate3d(0, -10px, 0); }
+      to   { transform:translate3d(var(--drift, 20px), 105cqh, 0); }
+    }
+
+    /* Kapa Deda Mraza na gornjem levom uglu kartice */
+    .ny-hat {
+      position:absolute; z-index:6; width:124px; top:-52px; left:-34px;
+      transform:rotate(-24deg); pointer-events:none;
+      filter:drop-shadow(0 8px 12px rgba(0,0,0,0.35));
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ny-flake { display:none; }
+      .ny-pill-dot { animation:none; }
+    }
+
+    @media (max-width:960px) {
+      .ny-card { grid-template-columns:1fr; }
+      .ny-media { min-height:0; aspect-ratio:3 / 2; }
+      .ny-media::after { background:linear-gradient(180deg, transparent 62%, rgba(20,17,13,0.6)); }
+      .ny-content { padding:1.8rem 1.4rem 1.7rem; }
+      .ny-hat { width:86px; top:-36px; left:-14px; }
+    }
+    @media (max-width:640px) {
+      .ny-section { padding:1rem 0 2.6rem; }
+      .ny-flake:nth-child(n+25) { display:none; }
+      .ny-prices { gap:0.6rem; }
+      .ny-price { padding:0.85rem 0.8rem; }
+      .ny-amount { font-size:2.2rem; }
+      .ny-actions { align-items:stretch; }
+      .ny-cta { width:100%; }
+    }

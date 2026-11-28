@@ -10,6 +10,7 @@ import MCBEBookButton from '@/components/MCBEBookButton';
 import AptVideoBox from '@/components/AptVideoBox';
 import YouTubeFacade from '@/components/YouTubeFacade';
 import RevealOnScroll from '@/components/RevealOnScroll';
+import NewYearPromo from '@/components/NewYearPromo';
 import { videoFor } from '@/data/videos';
 import { MASSAGES } from '@/data/massages';
 
@@ -283,6 +284,9 @@ export default function Home() {
           ))}
         </div>
       </div>
+
+      {/* ============ NOVA GODINA 2027. (sezonski — ukloniti posle praznika) ============ */}
+      <NewYearPromo />
 
       {/* ============ PROMO PACKAGES ============ */}
       <section className="promo-section">
