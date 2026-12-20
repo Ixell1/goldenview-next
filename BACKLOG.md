@@ -29,7 +29,17 @@ Status: urađeno, objavljeno 28.11.2026. Sudija: svih 11 PROLAZ. Slike: tekstovi
 10. [x] Kako doći do Sokobanje iz Beograda, Niša i Novog Sada
 11. [x] Sokobanja zimi (Ilijin dodatak, 28.11.): zimski doživljaji, ne smeštaj, da se ne preklapa sa postojećim tekstom „Nova godina i zimovanje"
 
+## 2026-12-20 - Nadogradnja (bezbednost i stabilnost)
+Status: urađeno i live. Poznati propusti: 7 (1 kritičan, 5 ozbiljnih) -> 0.
+
+1. [x] Next.js 15.5 -> 16.5, React 19.2 -> 19.3, TypeScript 6 -> 7. Node 24 na Vercelu ostaje (podržan)
+2. [x] Uklonjen nekorišćeni paket `@vercel/blob` (donosio je ranjivi `undici`), upload videa ide kroz `vercel blob put`
+3. [x] Zadržana podrška za starije iPhone-e i efekat zamućenja u meniju (nova verzija ih je podrazumevano gubila)
+4. [x] Datumi na spisku blogova prebačeni sa ćirilice na latinicu
+
 ## Otvoreno
 - [ ] **Posle 2.1.2027:** ukloniti sezonsku sekciju — obrisati liniju `<NewYearPromo />` u `src/app/page.tsx`, fajl `src/components/NewYearPromo.tsx` i CSS blok „NOVA GODINA 2027." u `globals.css`
 - [ ] Booking widget (Mobile-Calendar) prikazuje datume i dugmad **ćirilicom** („нов", „Одрасли", „Претрага") jer je MCBE srpski prevod ćiriličan, a sajt je latinica. Predlog: preslovljavanje ćirilica → latinica unutar widgeta
 - [ ] Vodiči (Ripaljka, Lepterija, Bovansko jezero): sudija savetuje više unikatnih informacija. Najjači potez: zameniti Wikimedia fotke sopstvenim fotkama i dodati iskustva gostiju
+- [ ] Engleski jezik: kad gost izabere EN i klikne na drugu stranicu, ona se prikaže na srpskom iako EN ostaje označen (postojalo i pre nadogradnje). Popravka: ponovo primeniti jezik pri promeni stranice u `src/context/LangContext.tsx`
+- [ ] Apartman A2 nema fotografiju u Mobile-Calendar sistemu (gost vidi „NEMA FOTOGRAFIJA"). Dodaje se u Mobile-Calendar nalogu

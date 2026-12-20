@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // `next dev` would otherwise write an AGENTS.md into this public repo
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   images: {
     formats: ['image/webp'],
     remotePatterns: [
