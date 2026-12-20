@@ -46,8 +46,8 @@ Shared JS bundle: 102 kB (vrlo dobro).
 
 ## 🛠 Tech stack
 
-- Next.js 15.5.15 App Router
-- React 19
+- Next.js 16.5 App Router (Turbopack)
+- React 19.3, TypeScript 7, Node 24 (Vercel)
 - TypeScript (ignore-during-builds, pokreni `npx tsc --noEmit` za check)
 - next/image za sve slike
 - Google Fonts via CDN link (Plus Jakarta Sans + Cormorant Garamond)

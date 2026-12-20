@@ -124,7 +124,6 @@
     .nav.scrolled {
       background:rgba(250,248,244,0.88);
       backdrop-filter:blur(18px) saturate(1.4);
-      -webkit-backdrop-filter:blur(18px) saturate(1.4);
       padding:0.9rem 2rem;
       box-shadow:0 2px 32px rgba(0,0,0,0.07);
       border-bottom:1px solid var(--border);
@@ -748,7 +747,7 @@
     }
     .bento-pill {
       display:inline-block; background:rgba(255,255,255,0.18);
-      backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+      backdrop-filter:blur(8px);
       border:1px solid rgba(255,255,255,0.28);
       color:#fff; font-size:0.68rem; font-weight:700;
       letter-spacing:0.1em; text-transform:uppercase;
@@ -1353,7 +1352,6 @@
       top:1rem; left:1rem;
       background:rgba(255,255,255,0.95);
       backdrop-filter:blur(8px);
-      -webkit-backdrop-filter:blur(8px);
       color:var(--ink);
       font-size:0.68rem;
       font-weight:700;
