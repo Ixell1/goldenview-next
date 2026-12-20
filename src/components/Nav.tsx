@@ -46,7 +46,7 @@ export default function Nav({ active, onDarkHero }: { active?: string; onDarkHer
             width={140}
             height={44}
             className="nav-logo-img"
-            priority
+            preload
           />
         </Link>
         <ul className="nav-links">

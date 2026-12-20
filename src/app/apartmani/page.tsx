@@ -90,7 +90,7 @@ export default function ApartmaniPage() {
       {/* HERO */}
       <section className="page-hero">
         <div className="page-hero-bg">
-          <Image src="/apt-images/apartman-3.webp" alt="Apartmani Goldenview" fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+          <Image src="/apt-images/apartman-3.webp" alt="Apartmani Goldenview" fill preload sizes="100vw" style={{ objectFit: 'cover' }} />
         </div>
         <div className="page-hero-content">
           <span className="eyebrow"><span data-sr="Smeštaj" data-en="Accommodation">Smeštaj</span></span>

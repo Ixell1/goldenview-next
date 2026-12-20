@@ -3,7 +3,7 @@
 Prezentacioni sajt apartmanskog kompleksa. Izvor istine za sekcije/tekst starog sajta: `reference.php` u root-u (skinut sa udruzenjeradar.rs/goldenview) — sve sekcije moraju postojati i na novom sajtu.
 
 ## Stack
-- Next.js (`src/` struktura), @vercel/blob za medije. Deploy: Vercel. Status deploya: `DEPLOY-STATUS.md`.
+- Next.js 16 (`src/` struktura, Turbopack), React 19, TypeScript 7, Node 24 na Vercelu. Mediji su na Vercel Blob-u, upload kroz `vercel blob put`. Deploy: Vercel. Status deploya: `DEPLOY-STATUS.md`.
 - Video fajlovi apartmana: `public/apt-videos/` je u .gitignore (preveliki za git) — video se služi preko Vercel Blob. Ako se video "ne učitava / crn je", prvo proveri Blob URL-ove i network 404, to je istorijski najčešći bug ovde.
 
 ## ⚠️ JAVAN REPO

@@ -105,7 +105,7 @@ export default function GalerijaPage() {
       {/* HERO */}
       <section className="page-hero">
         <div className="page-hero-bg">
-          <Image src="/Hero-goldenview.webp" alt="Goldenview" fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+          <Image src="/Hero-goldenview.webp" alt="Goldenview" fill preload sizes="100vw" style={{ objectFit: 'cover' }} />
         </div>
         <div className="page-hero-content">
           <span className="eyebrow"><span data-sr="Galerija" data-en="Gallery">Galerija</span></span>

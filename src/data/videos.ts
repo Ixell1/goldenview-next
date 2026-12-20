@@ -4,8 +4,8 @@
 // ignores the gitignored /public/apt-videos folder.
 //
 // To re-upload / add a video: put the .mp4 in /public/apt-videos locally and
-// run the blob upload (npm pkg @vercel/blob + BLOB_READ_WRITE_TOKEN), then add
-// its id here. The /public copies stay gitignored and are only the source for
+// upload it with the Vercel CLI (`vercel blob put <file> --access public --pathname apt-videos/<id>.mp4`),
+// then add its id here. The /public copies stay gitignored and are only the source for
 // uploads.
 const BLOB_BASE = 'https://nii8iw9w4iaqm1ot.public.blob.vercel-storage.com/apt-videos';
 

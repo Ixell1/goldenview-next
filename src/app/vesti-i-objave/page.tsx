@@ -31,7 +31,7 @@ export default function BlogIndex() {
 
       <section className="page-hero">
         <div className="page-hero-bg">
-          <Image src="/spa-images/new/ambijent-spa.webp" alt="Sokobanja" fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+          <Image src="/spa-images/new/ambijent-spa.webp" alt="Sokobanja" fill preload sizes="100vw" style={{ objectFit: 'cover' }} />
         </div>
         <div className="page-hero-content">
           <span className="eyebrow"><span data-sr="Blog" data-en="Blog">Blog</span></span>

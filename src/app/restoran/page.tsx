@@ -27,7 +27,7 @@ export default function RestoranPage() {
       {/* HERO */}
       <section className="page-hero">
         <div className="page-hero-bg">
-          <Image src="/rest-images/new/food-hero.webp" alt="Restoran Goldenview" fill priority sizes="100vw" style={{ objectFit: 'cover' }} />
+          <Image src="/rest-images/new/food-hero.webp" alt="Restoran Goldenview" fill preload sizes="100vw" style={{ objectFit: 'cover' }} />
         </div>
         <div className="page-hero-content">
           <span className="eyebrow"><span data-sr="Restoran" data-en="Restaurant">Restoran</span></span>

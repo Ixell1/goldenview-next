@@ -143,7 +143,7 @@ export default async function BlogPostPage({ params }: Params) {
       <article className="blog-post">
         <header className="blog-post-hero">
           <div className="blog-post-hero-bg">
-            <Image src={post.cover} alt={post.coverAlt} fill priority sizes="100vw" style={{ objectFit: 'cover', objectPosition: post.coverPosition }} />
+            <Image src={post.cover} alt={post.coverAlt} fill preload sizes="100vw" style={{ objectFit: 'cover', objectPosition: post.coverPosition }} />
           </div>
           <div className="blog-post-hero-content">
             <nav className="blog-breadcrumb" aria-label="Breadcrumb">

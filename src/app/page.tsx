@@ -243,7 +243,7 @@ export default function Home() {
             <Image
               src="/Hero-goldenview.webp"
               alt="Goldenview Spa & Wellness"
-              fill priority
+              fill preload
               sizes="(max-width: 1024px) 100vw, 55vw"
               style={{ objectFit: 'cover', borderRadius: 'var(--r-lg)' }}
             />
