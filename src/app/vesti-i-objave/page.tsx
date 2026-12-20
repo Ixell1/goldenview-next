@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const fmt = (iso: string) =>
-  new Date(iso).toLocaleDateString('sr-RS', { day: 'numeric', month: 'long', year: 'numeric' });
+  new Date(iso).toLocaleDateString('sr-Latn-RS', { day: 'numeric', month: 'long', year: 'numeric' });
 
 export default function BlogIndex() {
   const posts = [...BLOG_POSTS].sort((a, b) => (a.date < b.date ? 1 : -1));
