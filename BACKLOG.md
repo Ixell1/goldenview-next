@@ -43,8 +43,8 @@ Status: urađeno i live.
 1. [x] Zimski jelovnik na sajtu (`/jelovnik.pdf`), kompresovan 26 MB -> 5 MB, tekst ostao pravi tekst
 2. [x] Letnji jelovnik sačuvan u `arhiva/jelovnici/jelovnik-letnji-2026.pdf` (nije na sajtu)
 3. [x] Stara adresa `/rest-images/new/jelovnik.pdf` preusmerava na novu (stara se keširala godinu dana)
-5. [x] Strana sa masažama izbačena iz jelovnika (24.12., Ilija); cenovnik masaža ostaje na stranici Wellness
 4. [x] Blogovi usklađeni sa zimskim jelovnikom (nema „Sokobanjskog prženog" ni hladnog rtanjskog čaja; dodati sarma, kuvano vino, pita sa jabukama/višnjama)
+5. [x] Strana sa masažama izbačena iz jelovnika (24.12., Ilija); cenovnik masaža ostaje na stranici Wellness
 
 ## Otvoreno
 - [ ] **Posle 2.1.2027:** ukloniti sezonsku sekciju — obrisati liniju `<NewYearPromo />` u `src/app/page.tsx`, fajl `src/components/NewYearPromo.tsx` i CSS blok „NOVA GODINA 2027." u `globals.css`
