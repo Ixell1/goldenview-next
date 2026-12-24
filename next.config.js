@@ -19,7 +19,12 @@ const nextConfig = {
       '/jelovnik', '/jelovnik-2', '/dorucak', '/predjela', '/salate',
       '/dezerti', '/bezalkoholna-pica', '/alkoholna-pica', '/karta-picaa',
     ];
-    return toRestoran.map((source) => ({ source, destination: '/restoran', permanent: true }));
+    return [
+      ...toRestoran.map((source) => ({ source, destination: '/restoran', permanent: true })),
+      // The menu used to live under /rest-images/, which is cached as immutable for a year,
+      // so a swapped file never reached returning visitors. /jelovnik.pdf is revalidated.
+      { source: '/rest-images/new/jelovnik.pdf', destination: '/jelovnik.pdf', permanent: true },
+    ];
   },
 };
 module.exports = nextConfig;

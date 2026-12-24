@@ -68,7 +68,7 @@ const RESTAURANT = {
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
     opens: '08:30', closes: '00:00',
   }],
-  hasMenu: `${SITE}/rest-images/new/jelovnik.pdf`,
+  hasMenu: `${SITE}/jelovnik.pdf`,
 };
 
 export function LodgingSchema() {

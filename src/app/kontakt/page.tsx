@@ -93,7 +93,7 @@ export default function KontaktPage() {
                     <span><span data-sr="Svaki dan 08:30 – 00:00" data-en="Every day 08:30 – 00:00">Svaki dan 08:30 – 00:00</span></span>
                   </div>
                 </div>
-                <a href="/rest-images/new/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ marginTop: '1rem', width: 'fit-content' }}>
+                <a href="/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ marginTop: '1rem', width: 'fit-content' }}>
                   <span data-sr="Pogledaj jelovnik" data-en="View menu">Pogledaj jelovnik</span>
                 </a>
               </div>

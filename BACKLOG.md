@@ -37,9 +37,19 @@ Status: urađeno i live. Poznati propusti: 7 (1 kritičan, 5 ozbiljnih) -> 0.
 3. [x] Zadržana podrška za starije iPhone-e i efekat zamućenja u meniju (nova verzija ih je podrazumevano gubila)
 4. [x] Datumi na spisku blogova prebačeni sa ćirilice na latinicu
 
+## 2026-12-24 - Zimski jelovnik 2026/27
+Status: urađeno i live.
+
+1. [x] Zimski jelovnik na sajtu (`/jelovnik.pdf`), kompresovan 26 MB -> 5 MB, tekst ostao pravi tekst
+2. [x] Letnji jelovnik sačuvan u `arhiva/jelovnici/jelovnik-letnji-2026.pdf` (nije na sajtu)
+3. [x] Stara adresa `/rest-images/new/jelovnik.pdf` preusmerava na novu (stara se keširala godinu dana)
+4. [x] Blogovi usklađeni sa zimskim jelovnikom (nema „Sokobanjskog prženog" ni hladnog rtanjskog čaja; dodati sarma, kuvano vino, pita sa jabukama/višnjama)
+
 ## Otvoreno
 - [ ] **Posle 2.1.2027:** ukloniti sezonsku sekciju — obrisati liniju `<NewYearPromo />` u `src/app/page.tsx`, fajl `src/components/NewYearPromo.tsx` i CSS blok „NOVA GODINA 2027." u `globals.css`
 - [ ] Booking widget (Mobile-Calendar) prikazuje datume i dugmad **ćirilicom** („нов", „Одрасли", „Претрага") jer je MCBE srpski prevod ćiriličan, a sajt je latinica. Predlog: preslovljavanje ćirilica → latinica unutar widgeta
 - [ ] Vodiči (Ripaljka, Lepterija, Bovansko jezero): sudija savetuje više unikatnih informacija. Najjači potez: zameniti Wikimedia fotke sopstvenim fotkama i dodati iskustva gostiju
 - [ ] Engleski jezik: kad gost izabere EN i klikne na drugu stranicu, ona se prikaže na srpskom iako EN ostaje označen (postojalo i pre nadogradnje). Popravka: ponovo primeniti jezik pri promeni stranice u `src/context/LangContext.tsx`
 - [ ] Apartman A2 nema fotografiju u Mobile-Calendar sistemu (gost vidi „NEMA FOTOGRAFIJA"). Dodaje se u Mobile-Calendar nalogu
+- [ ] Zimski jelovnik (strana sa masažama) kaže „zakazivanje 2 sata ranije", a sajt kaže 24 sata (po Ilijinom zahtevu). Uskladiti u Canvi ili na sajtu
+- [ ] Zimski jelovnik: „Pansionski doručak služi se od 8:00 do 11:00", a sajt i blogovi kažu da restoran radi od 08:30. Potvrditi tačno vreme

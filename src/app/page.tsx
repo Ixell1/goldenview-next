@@ -677,7 +677,7 @@ export default function Home() {
                 <span className="rest-tag"><span data-sr="Sezonski meni" data-en="Seasonal menu">Sezonski meni</span></span>
               </div>
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-                <a href="/rest-images/new/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold">
+                <a href="/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold">
                   <span data-sr="Pogledaj jelovnik" data-en="View menu">Pogledaj jelovnik</span>
                 </a>
                 <Link href="/restoran" className="btn btn-outline">

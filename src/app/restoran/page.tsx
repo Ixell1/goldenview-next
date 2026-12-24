@@ -67,7 +67,7 @@ export default function RestoranPage() {
                 <li><span className="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg></span><span data-sr="Paste, riba, pileća jela" data-en="Pasta, fish, chicken">Paste, riba, pileća jela</span></li>
                 <li><span className="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg></span><span data-sr="Sveže salate i meze" data-en="Fresh salads and meze">Sveže salate i meze</span></li>
               </ul>
-              <a href="/rest-images/new/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ marginTop: '1.5rem', width: 'fit-content' }}>
+              <a href="/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ marginTop: '1.5rem', width: 'fit-content' }}>
                 <span data-sr="Pogledaj jelovnik" data-en="View menu">Pogledaj jelovnik</span>
               </a>
             </div>
@@ -169,7 +169,7 @@ export default function RestoranPage() {
                 <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-sr="Jela sa roštilja, paste i salate" data-en="Grilled dishes, pastas and salads">Jela sa roštilja, paste i salate</span></li>
                 <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-sr="Doručak, deserti i pića" data-en="Breakfast, desserts and drinks">Doručak, deserti i pića</span></li>
               </ul>
-              <a href="/rest-images/new/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold menu-banner-btn">
+              <a href="/jelovnik.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold menu-banner-btn">
                 <span data-sr="Otvori jelovnik (PDF)" data-en="Open menu (PDF)">Otvori jelovnik (PDF)</span>
               </a>
             </div>
