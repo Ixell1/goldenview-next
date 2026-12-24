@@ -43,6 +43,7 @@ Status: urađeno i live.
 1. [x] Zimski jelovnik na sajtu (`/jelovnik.pdf`), kompresovan 26 MB -> 5 MB, tekst ostao pravi tekst
 2. [x] Letnji jelovnik sačuvan u `arhiva/jelovnici/jelovnik-letnji-2026.pdf` (nije na sajtu)
 3. [x] Stara adresa `/rest-images/new/jelovnik.pdf` preusmerava na novu (stara se keširala godinu dana)
+5. [x] Strana sa masažama izbačena iz jelovnika (24.12., Ilija); cenovnik masaža ostaje na stranici Wellness
 4. [x] Blogovi usklađeni sa zimskim jelovnikom (nema „Sokobanjskog prženog" ni hladnog rtanjskog čaja; dodati sarma, kuvano vino, pita sa jabukama/višnjama)
 
 ## Otvoreno
@@ -51,5 +52,4 @@ Status: urađeno i live.
 - [ ] Vodiči (Ripaljka, Lepterija, Bovansko jezero): sudija savetuje više unikatnih informacija. Najjači potez: zameniti Wikimedia fotke sopstvenim fotkama i dodati iskustva gostiju
 - [ ] Engleski jezik: kad gost izabere EN i klikne na drugu stranicu, ona se prikaže na srpskom iako EN ostaje označen (postojalo i pre nadogradnje). Popravka: ponovo primeniti jezik pri promeni stranice u `src/context/LangContext.tsx`
 - [ ] Apartman A2 nema fotografiju u Mobile-Calendar sistemu (gost vidi „NEMA FOTOGRAFIJA"). Dodaje se u Mobile-Calendar nalogu
-- [ ] Zimski jelovnik (strana sa masažama) kaže „zakazivanje 2 sata ranije", a sajt kaže 24 sata (po Ilijinom zahtevu). Uskladiti u Canvi ili na sajtu
 - [ ] Zimski jelovnik: „Pansionski doručak služi se od 8:00 do 11:00", a sajt i blogovi kažu da restoran radi od 08:30. Potvrditi tačno vreme
